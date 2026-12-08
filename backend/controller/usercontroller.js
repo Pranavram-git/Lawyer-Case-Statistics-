@@ -12,7 +12,7 @@ const register = async (req, res) => {
         if (oldUser) {
             return res.status(400).json({
                 success: false,
-                message: "Email already exists"
+                message: "Email already exists!!"
             });
         }
 
