@@ -27,7 +27,7 @@ function Login() {
     
 return (
   <div className="flex flex-col items-center justify-center min-h-screen bg-slate-100 text-center">
-  <h1 className="text-2xl font-bold text-purple-600 mb-4">Login Page</h1>
+  <h1 className="text-2xl font-bold text-purple-600 mb-4"> Welcome to Login Page</h1>
 
   <form onSubmit={handlesubmit} className="flex flex-col items-center gap-3">
     <div className="flex flex-col items-center gap-3 bg-white border border-slate-200 p-6 rounded-lg shadow">
