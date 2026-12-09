@@ -4,3 +4,5 @@ export const registerschema = z.object({
     email : z.string().email("enter a valid email"),
     password : z.string().min(8,"password should be min of 8 char"),
 })
+
+
