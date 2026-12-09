@@ -9,7 +9,6 @@ app.get("/api/get",(req,res) =>{
         success:true,
         message:"ok success"
     })
-    
 
 })
 
