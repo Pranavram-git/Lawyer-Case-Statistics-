@@ -16,6 +16,7 @@ function Task() {
     useEffect(() => {
         getUsers();
     }, []);
+    
 
     // Get all users and animators
     const getUsers = async () => {
