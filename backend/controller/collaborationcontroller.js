@@ -10,6 +10,7 @@ const transporter = nodemailer.createTransport({
     }
 });
 
+
 // Send collaboration request
 const sendRequest = async (req, res) => {
     try {
